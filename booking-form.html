@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Booking</title>
+    <link rel="stylesheet" href="booking-form.css">
+</head>
+<body>
+    <div>
+        <img src="https://images.wallpapersden.com/image/download/lonely-little-misty-forest-trail-adventure_bmdqZmuUmZqaraWkpJRmbmdlrWZlbmw.jpg">
+
+        <div class="form">
+            <h2>Booking</h2>
+            <form >
+                <div class="container">
+                    
+                        <input type="text" placeholder="Enter Your Name" required>
+                                         
+                        <input type="email" placeholder="Enter Your Email"required>
+                                                          
+                        <input type="phone" placeholder="Enter Your Phone Number" required>
+                        
+                        <select>
+                            <option>Choose Your Destination</option>
+                            <option style="color: black;">India</option>
+                            <option style="color: black;">Japan</option>
+                            <option style="color: black;">China</option>
+                            <option style="color: black;">Africa</option>
+                            <option style="color: black;">Brazil</option>
+                        </select>
+
+                        <div class="elem-group inlined">
+                            <label for="checkin-date">Check-in Date</label>
+                            <input type="date" required>
+                          </div>
+                          
+                          <div class="elem-group inlined">
+                            <label for="checkout-date">Check-out Date</label>
+                            <input type="date" required>
+                          </div>
+                          
+                            <label>Select Room Preference</label>
+                            <select name="room_preference" required>
+                                <option value="" style="color: black;">Choose a Room from the List</option>
+                                <option value="connecting"style="color: black;">Connecting</option>
+                                <option value="adjoining"style="color: black;">Adjoining</option>
+                                <option value="adjacent"style="color: black;">Adjacent</option>
+                            </select>
+
+                            <label>Anything Else?</label>
+                                <textarea placeholder="Tell us anything else that might be important." required></textarea>
+                             
+                            <button type="submit">Submit</button>
+                                      
+                    <button type="button" class="cancelbtn" type="submit" onclick="cancel()">Cancel</button>
+                </div>
+
+            </form>
+        </div>
+    </div>
+</body>
+</html>
